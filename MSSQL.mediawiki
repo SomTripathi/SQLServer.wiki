@@ -2,6 +2,7 @@ MSSQL also called as SQL Server is database management system (DBMS).
 This wiki includes references to several MSSQL related topics, T-SQL scripts and procedures that you can use in your daily administration. 
 
 ==Index==
+* [[SQL Server: Versions and Editions]]
 * [[SQL Server: Installation and Server Configuration]]
 * [[SQL Server: Database Administration]]
 * [[SQL Server: Indexing and Performance Tuning]]
