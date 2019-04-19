@@ -1,2 +1,4 @@
-Welcome to the SQLServer wiki!
-This is testing [[MSSQL]].
+==Welcome==
+Welcome to MSSQL Wiki in my words. I have tried to includes all topics related with MSSQL that I came across in last 14 years of my database administration experience. 
+
+
