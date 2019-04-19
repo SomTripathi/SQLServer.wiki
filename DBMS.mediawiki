@@ -1,0 +1,2 @@
+* A DBMS is abbreviated as Database Management System is a networking based software that allows storing and retrieving data securely.
+* 
