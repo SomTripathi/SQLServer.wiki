@@ -1,3 +1,4 @@
 ==Introduction==
-* SQL Server is flagship database management system [[DBMS]] by Microsoft.
-* 
+* SQL Server is a database management system [[DBMS]] by Microsoft.
+* The DBMS type of SQL Server is [[RDBMS]] (Relational Database Management System).
+
