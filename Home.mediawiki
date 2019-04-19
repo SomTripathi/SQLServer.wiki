@@ -1,2 +1,2 @@
 Welcome to the SQLServer wiki!
-This is testing [MSSQL].
+This is testing [[MSSQL]].
